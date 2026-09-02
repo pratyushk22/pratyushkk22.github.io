@@ -53,7 +53,7 @@
   .year{font-weight:700;margin:18px 0 6px;font-size:15px}
   .news{list-style:none}
   .news li{display:flex;gap:14px;padding:5px 0;font-size:15px;align-items:baseline}
-  .news .date{flex-shrink:0;color:var(--soft);font-variant-numeric:tabular-nums;font-size:13.5px;width:92px}
+  .news .date{flex-shrink:0;color:var(--soft);font-variant-numeric:tabular-nums;font-size:13.5px;width:110px;white-space:nowrap}
 
   /* publications */
   .pub{display:flex;gap:18px;padding:18px 0;border-bottom:1px solid var(--line);align-items:flex-start}
@@ -116,7 +116,7 @@
           </span>
         </span>
         <a href="#projects">Projects</a>
-        <a href="#">Resume</a>
+        <a href="cv.pdf" target="_blank" rel="noopener">Resume</a>
       </nav>
   </div>
 </header>
@@ -125,8 +125,7 @@
 
   <div class="intro">
     <div class="photo">
-      <img class="ph" src="IMG_7637_Original.jpg" alt="Pratyush Kumar Sethy">
-      <!-- replace with: <img src="me.jpg" alt="Prat"> -->
+      <img src="profile.jpg" alt="Pratyush Kumar Sethy">
     </div>
     <div class="who-block">
       <div class="who">Pratyush Kumar Sethy</div>
@@ -151,33 +150,49 @@
   <ul class="news">
     <li><span class="date">01.2026</span><span>Started a paper/project under Prof. Hanumant Singh Shekhawat</span></li>
     <li><span class="date">17.05.2026</span><span>Started my internship at Mastercard.</span></li>
-    <li><span class="date">08.2026</span><span>To begin my Bachelor's Thesis research under Prof. M. K. Bhuyan.</span></li>
+    <li><span class="date">08.2026</span><span>Began my Bachelor's Thesis research under Prof. Prithwijit Guha.</span></li>
   </ul>
 
   <h2 id="publications">Publications</h2>
-  <!--
   <div class="pub">
-    <div class="thumb"><div class="ph">paper1.png</div></div>
     <div class="meta">
-      <div class="t">ECG Denoising via Neural ODEs with Symmetric-Jacobian Regularization</div>
-      <div class="a"><b>Prat</b>, [co-author], M. K. Bhuyan.</div>
-      <div class="v">IHCI 2026 (Springer LNCS) — in progress</div>
-      <div class="lnks"><a href="#">arXiv</a><a href="#">Code</a><a href="#">Project Page</a></div>
+      <div class="t">ECG Denoising with Latent Neural ODEs</div>
+      <div class="a"><b>Pratyush Kumar Sethy</b>, with Prof. Hanumant Singh Shekhawat.</div>
+      <div class="v">Manuscript under review — 2026</div>
+      <div class="lnks"><a href="#">Paper</a><a href="#">Code</a></div>
     </div>
-  </div>-->
+  </div>
 
   <h2 id="projects">Projects</h2>
   <div class="litem">
-    <a class="h" href="#"> Ongoing project at Mastercard :</a>
-    <!--bipartite account–merchant graph topology metrics over US open-banking data, built in PySpark on Databricks (Mastercard).-->
+    <a class="h" href="#">Temporal–Frequency Compression of rPPG Signals :</a>
+    With Prof. M. K. Bhuyan. Compressing remote photoplethysmography signals while preserving the temporal and spectral information cardiac-rate detection depends on.
+    <span class="meta">[2026 – present]</span>
   </div>
   <div class="litem">
-    <a class="h" href="#">IMC Trading 2026 :</a>
-    Ranked ~200 in the country this year. Tried my hands at quantitative finance
+    <a class="h" href="#">Needle-Tip Tracking for Ultrasound-Guided Interventions :</a>
+    With Prof. Manish Bhatt. Photoacoustically-supervised, uncertainty-aware tracking of the needle tip.
+    <span class="meta">[2026 – present]</span>
   </div>
   <div class="litem">
-    <a class="h" href="#">Competitive Programming :</a>
-    1611 rated on Codeforces
+    <a class="h" href="#">Kolkata AQI Estimation :</a>
+    Estimating PM2.5 at unmonitored locations across Kolkata from 13 CPCB monitors, with land-use covariates from OpenStreetMap.
+    <span class="meta">[2026 – present]</span>
+  </div>
+  <div class="litem">
+    <a class="h" href="#">Chess Engine :</a>
+    A UCI-compliant engine in C++ with static evaluation and a pruned game-tree search.
+    <span class="meta">[2026]</span>
+  </div>
+  <div class="litem">
+    <a class="h" href="#">Hardware Pong on FPGA :</a>
+    Two-player Pong in Verilog with a VGA controller and an FSM game engine, no soft processor.
+    <span class="meta">[2026]</span>
+  </div>
+  <div class="litem">
+    <a class="h" href="https://bit.ly/3TMJuof">Clearvision :</a>
+    Streamlit app for image deblurring, trained with a U-Net generator and PatchGAN discriminator.
+    <span class="meta">[2025]</span>
   </div>
 
   <h2>Experience</h2>
@@ -191,8 +206,12 @@
   </div>-->
 
   <h2>Achievements</h2>
-  <div class="litem"><a class="h" href="#">IMC Trading 2026 :</a> Ranked ~200 in the country.</div>
-  <div class="litem"><a class="h" href="#">Competitive Programming :</a> 1611 on Codeforces.</div>
+  <div class="litem"><a class="h" href="https://codeforces.com/profile/pratyushhh">Competitive Programming :</a> Expert on Codeforces, peak rating 1623.</div>
+  <div class="litem"><a class="h" href="#">IMC Prosperity 2026 :</a> All-India Rank 240.</div>
+  <div class="litem"><a class="h" href="#">Mensa India :</a> Member.</div>
+  <div class="litem"><a class="h" href="#">Department Rank :</a> Rank 2 in the second year and Rank 3 in the third year; nominated for the OPJEMS Scholarship.</div>
+  <div class="litem"><a class="h" href="#">KVPY SA :</a> Extended merit list. <span class="meta">[2022]</span></div>
+  <div class="litem"><a class="h" href="#">NTSE Stage 1 :</a> State rank 46 in West Bengal. <span class="meta">[2021]</span></div>
 
   <h2>Coursework</h2>
   <ul class="news">
@@ -200,16 +219,15 @@
     <li><span class="date">EE250</span><span>Control Systems</span></li>
     <li><span class="date">EE5533</span><span>Information Theory</span></li>
     <li><span class="date">CS101</span><span>Computing Fundamentals</span></li>
-    <li><span class="date">MA102</span><span>Linear Algebra</span></li>
-    <li><span class="date">MA102</span><span>Ordinary Differential Equations</span></li>
+    <li><span class="date">MA102</span><span>Linear Algebra &amp; Ordinary Differential Equations</span></li>
     <li><span class="date">MA201</span><span>Partial Differential Equations</span></li>
     <li><span class="date">EE370</span><span>Power Electronics</span></li>
     <li><span class="date">EE230</span><span>Probability and Random Processes</span></li>
     <li><span class="date">EE220</span><span>Signals and Systems</span></li>
     <li><span class="date">EE390</span><span>Data Structures &amp; Algorithms</span></li>
     <li><span class="date">Audit Course</span><span>Introduction to Reinforcement Learning</span></li>
-    <li><span class="date">CS229( Online )</span><span><a href="https://arrow-rain-66d.notion.site/CS229-Machine-Learning-3795ef281b9b80b4abecd0e92363c4a5?source=copy_link" target="_blank">Machine Learning</a> — my notes &amp; understanding</span></li>
-    <li><span class="date">CS230( Online )</span><span><a href="https://arrow-rain-66d.notion.site/CS230-Deep-Learning-3795ef281b9b805b8c41d6fd204fa0f4?source=copy_link" target="_blank">Deep Learning</a> — my notes &amp; understanding</span></li>
+    <li><span class="date">CS229 (online)</span><span><a href="https://arrow-rain-66d.notion.site/CS229-Machine-Learning-3795ef281b9b80b4abecd0e92363c4a5?source=copy_link" target="_blank">Machine Learning</a> — my notes &amp; understanding</span></li>
+    <li><span class="date">CS230 (online)</span><span><a href="https://arrow-rain-66d.notion.site/CS230-Deep-Learning-3795ef281b9b805b8c41d6fd204fa0f4?source=copy_link" target="_blank">Deep Learning</a> — my notes &amp; understanding</span></li>
   </ul>
 
   <blockquote>
